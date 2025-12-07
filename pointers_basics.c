@@ -3,11 +3,12 @@
 /* 1) Pointer to local variable n and modify it */
 void pointer_to_n_demo(void) {
     int n = 10;
+    int old=n;
     int *ptr_to_n = &n;
 
     *ptr_to_n += 5;  // increase via pointer
 
-    printf("pointer_to_n_demo: n = %d (via pointer = %d)\n", n, *ptr_to_n);
+    printf("pointer_to_n_demo: pointing to location having address= %p \n and  have initial value in it is %d and \n after increament value by 5 through pointer new value is %d\n  ",(void *)ptr_to_n, old,n );
 }
 
 /* 2) Array [10, 30, 2000] and pointer iterating + printing value + address */
